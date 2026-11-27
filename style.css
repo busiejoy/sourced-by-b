@@ -1852,3 +1852,6 @@ h2 em {
   border-color: #4b3025;
   color: #ffffff;
 }
+
+.credit { font-size: 0.85rem; opacity: 0.8; margin-top: 0.4rem; }
+.credit a { text-decoration: underline; }
